@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Makeup Artist in Lekki, Lagos | Winks & Glam by Kabbie</title>
-<meta name="description" content="Makeup artist in Lekki, Lagos. Soft glam from ₦40,000, party glam, bridal glam and home service makeup. Book Winks & Glam by Kabbie on WhatsApp.">
-<meta property="og:title" content="Makeup Artist in Lekki, Lagos | Winks & Glam by Kabbie">
+<title>Makeup Artist in Lekki, Lagos | Winks by Kabbie</title>
+<meta name="description" content="Makeup artist in Lekki, Lagos. Soft glam from ₦40,000, party glam, bridal glam and home service makeup. Book Winks by Kabbie online.">
+<meta property="og:title" content="Makeup Artist in Lekki, Lagos | Winks by Kabbie">
 <meta property="og:type" content="website">
 <meta property="og:description" content="Soft glam, party glam, bridal glam and home service makeup in Lekki, Lagos. Book on WhatsApp.">
 <meta name="theme-color" content="#FFFBF7">
-<link rel="icon" href="images/logo.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2716%27 fill=%27%239A6247%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2717%27 text-anchor=%27middle%27 fill=%27%23FFFBF7%27 font-family=%27Georgia,serif%27%3EW%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
@@ -17,8 +17,8 @@
 {
  "@context": "https://schema.org",
  "@type": "HealthAndBeautyBusiness",
- "name": "Winks & Glam by Kabbie",
- "alternateName": "Winks and Glam",
+ "name": "Winks by Kabbie",
+ "alternateName": "WinksByKabbie",
  "description": "Makeup artist in Lekki, Lagos offering soft glam, party glam, bridal glam and home service makeup.",
  "telephone": "+2349137320193",
  "address": {
@@ -365,6 +365,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer b{font-family:var(--serif);font-size:1.4rem;font-weight:600;color:var(--ink);display:block}
 footer a:hover{color:var(--ink)}
 
+footer .credit{display:block;margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.85rem}
+.credit a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .float{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:0 6px 24px rgba(74,47,37,.28)}
 
 @media (max-width:860px){
@@ -387,6 +389,35 @@ footer a:hover{color:var(--ink)}
   .fact:first-child{border-top:0}
   section{padding:64px 0}
 }
+/* booking */
+dialog#book{border:0;padding:0;border-radius:20px;width:min(560px,100vw - 20px);max-height:92vh;background:var(--bg);color:var(--ink);overflow:hidden}
+dialog#book::backdrop{background:rgba(36,24,18,.55)}
+.bk{padding:22px 22px 26px;overflow-y:auto;max-height:92vh;display:block}
+.bk-h{display:flex;justify-content:space-between;align-items:center}
+.bk-x{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:1.4rem;cursor:pointer}
+.bk h3{font:500 .95rem var(--sans);color:var(--muted);margin:24px 0 10px}
+.bk-demo{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:.88rem;color:var(--muted);margin:12px 0 0}
+.bk-g{margin:14px 0 6px;font-size:.8rem;color:var(--accent);letter-spacing:.04em}
+.bk-r{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer}
+.bk-r span{flex:1}.bk-r b{font-weight:500;white-space:nowrap}
+.bk-r input{accent-color:var(--accent);width:18px;height:18px}
+.bk-r:has(input:checked){border-color:var(--accent);background:var(--soft)}
+.bk select,.bk input[type=text],.bk input[type=tel],.bk input[type=email],.bk input:not([type]){width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;margin-bottom:10px}
+.bk select{margin-top:10px}
+.bk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bk-grid.s{grid-template-columns:repeat(2,1fr)}
+.bk-grid button{padding:10px 4px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer;line-height:1.3}
+.bk-grid button small{display:block;color:var(--muted);font-size:.75rem}
+.bk-grid button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.bk-grid button[aria-pressed=true] small{color:inherit}
+.bk-grid button:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.bk-more{margin-top:10px;background:none;border:0;color:var(--accent);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.bk-note{font-size:.85rem;color:var(--muted);margin-top:10px}
+.bk-sum{margin:18px 0 6px;padding:14px 16px;background:var(--soft);border-radius:12px;display:grid;gap:6px}
+.bk-sum div{display:flex;justify-content:space-between}.bk-sum .d{font-weight:500;color:var(--accent)}
+.bk-err{color:#B3402A;min-height:1.4em;font-size:.9rem;margin:8px 0}
+#bk-pay{width:100%}
+@media (max-width:560px){dialog#book{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0}.bk{max-height:100dvh;padding-bottom:calc(26px + env(safe-area-inset-bottom,0px))}}
 /* motion */
 body{overflow-x:clip}
 .btn:not(.float){position:relative}
@@ -438,7 +469,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><img src="images/logo.png" alt="">Winks &amp; Glam</a>
+    <a class="brand" href="#top">Winks by Kabbie</a>
     <nav class="links" id="menu" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#prices">Prices</a>
@@ -446,7 +477,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
       <a href="#visit">Visit</a>
     </nav>
     <div class="navr">
-      <a class="btn sm" href="https://wa.me/2349019918741?text=Hi%20Kabbie%2C%20I%27d%20like%20to%20book%20a%20glam%20session" target="_blank" rel="noopener">Book</a>
+      <a href="#book" data-book class="btn sm">Book</a>
       <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -460,13 +491,13 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
         <h1>Soft glam, party glam, made for you</h1>
         <p class="lead">Soft glam, party glam and bridal glam by Kabbie, in the studio or at your home.</p>
         <div class="cta">
-          <a class="btn" href="https://wa.me/2349019918741?text=Hi%20Kabbie%2C%20I%27d%20like%20to%20book%20a%20glam%20session" target="_blank" rel="noopener">Book your glam</a>
+          <a href="#book" data-book class="btn">Book your glam</a>
           <a class="btn ghost" href="#services">View services</a>
         </div>
       </div>
       <div class="arch">
-        <img src="images/glam5.webp" alt="Full glam with pink eyeshadow, butterfly necklace and glowing highlight by Winks &amp; Glam" fetchpriority="high">
-        <span class="badge">Book via WhatsApp or DM</span>
+        <img src="images/glam5.webp" alt="Full glam with pink eyeshadow, butterfly necklace and glowing highlight by Winks by Kabbie" fetchpriority="high">
+        <span class="badge">Book online · pay a deposit</span>
       </div>
     </div>
   </div>
@@ -483,7 +514,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
     <div class="wrap">
       <div class="head">
         <h2>Signature services</h2>
-        <p>Message us on WhatsApp with your date and the look you want, and we’ll confirm your slot.</p>
+        <p>Choose a service, pick your date and time, and pay a deposit to secure your slot.</p>
       </div>
       <div class="cards">
         <article class="card">
@@ -492,7 +523,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
             <h3>Soft glam</h3>
             <span class="price">₦40,000</span>
             <p>Smooth skin, warm blush and a natural flutter of lashes. Polished, never heavy.</p>
-            <a href="https://wa.me/2349019918741?text=Hi%20Kabbie%2C%20I%27d%20like%20to%20book%20Soft%20glam" target="_blank" rel="noopener">Book soft glam</a>
+            <a href="#book" data-book data-service="soft">Book soft glam</a>
           </div>
         </article>
         <article class="card">
@@ -501,7 +532,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
             <h3>Party glam</h3>
             <span class="price">₦50,000</span>
             <p>Defined eyes, glowing skin and a finish that holds up through the photos and the dancing.</p>
-            <a href="https://wa.me/2349019918741?text=Hi%20Kabbie%2C%20I%27d%20like%20to%20book%20Party%20glam" target="_blank" rel="noopener">Book party glam</a>
+            <a href="#book" data-book data-service="party">Book party glam</a>
           </div>
         </article>
         <article class="card">
@@ -510,7 +541,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
             <h3>Home service bookings</h3>
             <span class="price">From ₦90,000</span>
             <p>Kabbie comes to you. Get ready at home, stress free, before your event or shoot. Rates depend on your area.</p>
-            <a href="https://wa.me/2349019918741?text=Hi%20Kabbie%2C%20I%27d%20like%20to%20book%20a%20Home%20service" target="_blank" rel="noopener">Book home service</a>
+            <a href="#book" data-book data-service="home">Book home service</a>
           </div>
         </article>
       </div>
@@ -550,7 +581,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
     <div class="wrap">
       <div class="head">
         <h2>Price list</h2>
-        <p>Tap a category to see the full prices. Message us on WhatsApp to book your date.</p>
+        <p>Tap a category to see the full prices. Book online to secure your date.</p>
       </div>
       <div class="accs">
         <details class="acc" name="prices" open>
@@ -615,7 +646,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
           </div>
         </details>
       </div>
-      <div class="cta book"><a class="btn" href="https://wa.me/2349019918741?text=Hi%20Kabbie%2C%20I%27d%20like%20to%20book%20a%20glam%20session" target="_blank" rel="noopener">Book on WhatsApp</a></div>
+      <div class="cta book"><a href="#book" data-book class="btn">Book now</a></div>
     </div>
   </section>
 
@@ -623,7 +654,7 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
     <div class="wrap">
       <div>
         <h2>Beauty, femininity and soft luxury</h2>
-        <p class="copy">Winks &amp; Glam is a space to embrace your beauty, express yourself and leave feeling like the best version of you. Whether it’s a birthday, a shoot, an event or simply because, you deserve to feel gorgeous.</p>
+        <p class="copy">Winks by Kabbie is a space to embrace your beauty, express yourself and leave feeling like the best version of you. Whether it’s a birthday, a shoot, an event or simply because, you deserve to feel gorgeous.</p>
       </div>
       <div class="steps">
         <div class="step"><b>Birthdays &amp; events</b><span>Look the part from the first photo to the last dance.</span></div>
@@ -681,16 +712,16 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
     <div class="wrap">
       <div>
         <h2>Visit the studio</h2>
-        <address>Royal Pine Orchid, Lekki, Lagos<br>Book on WhatsApp: 0901 991 8741<br>Calls: 0913 732 0193</address>
+        <address>Royal Pine Orchid, Lekki, Lagos<br>WhatsApp: 0901 991 8741<br>Calls: 0913 732 0193</address>
         <div class="cta">
-          <a class="btn" href="https://wa.me/2349019918741?text=Hi%20Kabbie%2C%20I%27d%20like%20to%20book%20a%20glam%20session" target="_blank" rel="noopener">Book glam</a>
+          <a href="#book" data-book class="btn">Book glam</a>
           <a class="btn ghost" href="tel:+2349137320193">Call</a>
           <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Royal+Pine+Orchid+Lekki+Lagos" target="_blank" rel="noopener">Get directions</a>
         </div>
       </div>
       <div class="map">
         <a href="https://www.google.com/maps/search/?api=1&query=Royal+Pine+Orchid+Lekki+Lagos" target="_blank" rel="noopener">Open in Google Maps</a>
-        <iframe title="Map showing Winks &amp; Glam by Kabbie, Royal Pine Orchid, Lekki, Lagos" src="https://www.google.com/maps?q=Royal+Pine+Orchid+Lekki+Lagos&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <iframe title="Map showing Winks by Kabbie, Royal Pine Orchid, Lekki, Lagos" src="https://www.google.com/maps?q=Royal+Pine+Orchid+Lekki+Lagos&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
     </div>
   </section>
@@ -698,12 +729,31 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
 
 <footer>
   <div class="wrap">
-    <div><b>Winks &amp; Glam</b>by Kabbie · Lekki, Lagos</div>
-    <div>WhatsApp <a href="https://wa.me/2349019918741" target="_blank" rel="noopener">0901 991 8741</a><br>Call <a href="tel:+2349137320193">0913 732 0193</a><br><a href="https://www.instagram.com/wng_bykabbie/" target="_blank" rel="noopener">@wng_bykabbie</a> · Snapchat <a href="https://www.snapchat.com/add/kabbie231" target="_blank" rel="noopener">kabbie231</a><br>© 2026 Winks &amp; Glam</div>
+    <div><b>Winks by Kabbie</b>Makeup artist · Lekki, Lagos</div>
+    <div>WhatsApp <a href="https://wa.me/2349019918741" target="_blank" rel="noopener">0901 991 8741</a><br>Call <a href="tel:+2349137320193">0913 732 0193</a><br><a href="https://www.instagram.com/wng_bykabbie/" target="_blank" rel="noopener">@wng_bykabbie</a> · Snapchat <a href="https://www.snapchat.com/add/kabbie231" target="_blank" rel="noopener">kabbie231</a><br>© 2026 Winks by Kabbie</div>
   </div>
+  <div class="wrap credit">Built by <a href="https://sammykrafttech.com" target="_blank" rel="noopener">Sammykraft Technologies</a></div>
 </footer>
 
-<a class="btn float" href="https://wa.me/2349019918741?text=Hi%20Kabbie%2C%20I%27d%20like%20to%20book%20a%20glam%20session" target="_blank" rel="noopener">Book glam</a>
+<dialog id="book" aria-labelledby="bk-t"><div class="bk">
+  <div class="bk-h"><h2 id="bk-t">Book your glam</h2><button type="button" class="bk-x" aria-label="Close">×</button></div>
+  <p class="bk-demo" id="bk-demo">Preview only: payments aren’t connected yet, so nothing is charged or saved.</p>
+  <div id="bk-main">
+    <h3>1. Choose your service</h3><div id="bk-svc"></div><div id="bk-extra"></div>
+    <h3>2. Pick a date</h3><div id="bk-dates" class="bk-grid"></div><button type="button" class="bk-more" id="bk-more">Show more dates</button>
+    <h3>3. Pick a time</h3><div id="bk-slots" class="bk-grid s"></div><p class="bk-note">Need another time? Extra hours are available at an extra cost.</p>
+    <h3>4. Your details</h3>
+    <input id="bk-name" placeholder="Full name" aria-label="Full name" autocomplete="name">
+    <input id="bk-phone" placeholder="Phone number" aria-label="Phone number" type="tel" autocomplete="tel">
+    <input id="bk-email" placeholder="Email (for your confirmation)" aria-label="Email" type="email" autocomplete="email">
+    <input id="bk-addr" placeholder="Home address" aria-label="Home address" hidden>
+    <div class="bk-sum" id="bk-sum"></div>
+    <p class="bk-err" id="bk-err" role="alert"></p>
+    <button type="button" class="btn" id="bk-pay">Pay deposit</button>
+  </div>
+  <div id="bk-done" hidden></div>
+</div></dialog>
+<a href="#book" data-book class="btn float">Book glam</a>
 
 <script>
 (function(){
@@ -769,6 +819,60 @@ header.scrolled{box-shadow:0 8px 30px -18px rgba(74,47,37,.45)}
       })});
     }
   }
+})();
+</script>
+<script>
+(function(){
+var LIVE=false,DEP=.5,MAXD=60,BM=60000;
+var SL=["9 AM – 11 AM","11 AM – 1 PM","1 PM – 3 PM","3 PM – 5 PM","5 PM – 7 PM","7 PM – 9 PM"],ST=[9,11,13,15,17,19];
+function S(id,g,n,p,k,x){return Object.assign({id:id,g:g,n:n,p:p,k:k},x||{})}
+var SV=[S("soft","Studio","Soft glam",40000,1),S("party","Studio","Party glam",50000,1),S("bday","Studio","Birthday glam",70000,1),
+ S("shower","Bridal","Bridal shower",80000,2,{br:1}),S("white","Bridal","White wedding / reception",150000,2,{br:1}),S("trad","Bridal","Traditional / half day",200000,2,{br:1}),S("civil","Bridal","Civil wedding",100000,2,{br:1}),
+ S("prew","Shoots","Pre-wedding shoot",100000,1),S("mat","Shoots","Maternity shoot",80000,1),S("home","Home service","Home service",90000,1,{home:1})];
+var AR=[["Orchid / Chevron",90000],["Ikota / Eleganza / Ikota Estate",100000],["Osapa / Jakande / Agungi",105000],["Ikate",110000],["Lekki Phase 1 / Oniru",110000],["VGC / Sangotedo",120000],["Ikoyi",130000]];
+var $=function(s){return document.querySelector(s)},dlg=$("#book"),st,shown;
+function fmt(n){return "₦"+n.toLocaleString("en-NG")}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+// DEMO: every slot shows as open. Replace with a fetch to the booking API (returns the booked slots for a date) when it is connected.
+function taken(day){return SL.map(function(){return false})}
+function total(){if(!st.svc)return 0;return (st.svc.home?AR[st.area][1]:st.svc.p)+(st.svc.br?st.bm*BM:0)}
+function reset(){st={svc:null,area:0,bm:0,date:null,slot:null};shown=14;$("#bk-main").hidden=false;$("#bk-done").hidden=true;$("#bk-err").textContent="";["name","phone","email","addr"].forEach(function(k){$("#bk-"+k).value=""})}
+function renderSvc(){var g="",o="";SV.forEach(function(s){if(s.g!==g){g=s.g;o+='<p class="bk-g">'+g.toUpperCase()+'</p>'}
+ o+='<label class="bk-r"><input type="radio" name="svc" value="'+s.id+'"'+(st.svc&&st.svc.id===s.id?" checked":"")+'><span>'+s.n+'</span><b>'+(s.home?"From ":"")+fmt(s.p)+'</b></label>'});$("#bk-svc").innerHTML=o}
+function renderExtra(){var s=st.svc,o="";
+ if(s&&s.home)o='<select id="bk-area" aria-label="Your area">'+AR.map(function(a,i){return '<option value="'+i+'"'+(i===st.area?" selected":"")+'>'+a[0]+" · "+fmt(a[1])+'</option>'}).join("")+'</select>';
+ if(s&&s.br){o='<select id="bk-bm" aria-label="Bridesmaids">';for(var i=0;i<=10;i++)o+='<option value="'+i+'"'+(i===st.bm?" selected":"")+'>'+(i?i+" bridesmaid"+(i>1?"s":"")+" (+"+fmt(i*BM)+")":"No bridesmaids")+'</option>';o+='</select><p class="bk-note">Home or outdoor bridal service adds ₦30,000 to ₦50,000 depending on location, confirmed after booking.</p>'}
+ $("#bk-extra").innerHTML=o;$("#bk-addr").hidden=!(s&&s.home)}
+function renderDates(){var o="",n=new Date();for(var i=0;i<Math.min(shown,MAXD);i++){var d=new Date(n.getFullYear(),n.getMonth(),n.getDate()+i),k=iso(d);
+ o+='<button type="button" data-d="'+k+'" aria-pressed="'+(st.date===k)+'"><small>'+d.toLocaleDateString("en-GB",{weekday:"short"})+'</small>'+d.getDate()+' <small>'+d.toLocaleDateString("en-GB",{month:"short"})+'</small></button>'}
+ $("#bk-dates").innerHTML=o;$("#bk-more").hidden=shown>=MAXD}
+function renderSlots(){var o="";if(!st.date){$("#bk-slots").innerHTML='<p class="bk-note" style="grid-column:1/-1">Pick a date first.</p>';return}
+ var t=taken(st.date),now=new Date(),td=iso(now)===st.date,need=st.svc?st.svc.k:1;
+ SL.forEach(function(l,k){var ok=true;for(var j=0;j<need;j++)if(k+j>5||t[k+j])ok=false;if(td&&ST[k]<=now.getHours())ok=false;
+  o+='<button type="button" data-s="'+k+'" aria-pressed="'+(st.slot===k)+'"'+(ok?"":" disabled")+'>'+l+'</button>'});$("#bk-slots").innerHTML=o}
+function renderSum(){var t=total(),d=Math.round(t*DEP);$("#bk-sum").innerHTML='<div><span>Total</span><b>'+(st.svc?fmt(t):"₦0")+'</b></div><div class="d"><span>Deposit ('+DEP*100+'%)</span><b>'+(st.svc?fmt(d):"₦0")+'</b></div><div><span>Balance on the day</span><span>'+(st.svc?fmt(t-d):"₦0")+'</span></div>';$("#bk-pay").textContent=st.svc?"Pay "+fmt(d)+" deposit":"Pay deposit"}
+function all(){renderSvc();renderExtra();renderDates();renderSlots();renderSum()}
+function open(id){reset();st.svc=SV.filter(function(s){return s.id===id})[0]||null;all();dlg.showModal()}
+$("#bk-svc").addEventListener("change",function(e){st.svc=SV.filter(function(s){return s.id===e.target.value})[0];st.slot=null;renderExtra();renderSlots();renderSum()});
+$("#bk-extra").addEventListener("change",function(e){if(e.target.id==="bk-area")st.area=+e.target.value;if(e.target.id==="bk-bm")st.bm=+e.target.value;renderSum()});
+$("#bk-dates").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;st.date=b.dataset.d;st.slot=null;renderDates();renderSlots()});
+$("#bk-slots").addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.disabled)return;st.slot=+b.dataset.s;renderSlots()});
+$("#bk-more").addEventListener("click",function(){shown+=14;renderDates()});
+$("#bk-pay").addEventListener("click",function(){
+ var v=function(k){return $("#bk-"+k).value.trim()},err="";
+ if(!st.svc)err="Please choose a service.";else if(!st.date)err="Please pick a date.";else if(st.slot===null)err="Please pick a time.";
+ else if(v("name").length<2)err="Please enter your name.";else if(v("phone").replace(/\D/g,"").length<10)err="Please enter a valid phone number.";
+ else if(!/^\S+@\S+\.\S+$/.test(v("email")))err="Please enter a valid email.";else if(st.svc.home&&v("addr").length<5)err="Please enter your home address.";
+ $("#bk-err").textContent=err;if(err)return;
+ var t=total(),dep=Math.round(t*DEP),dd=new Date(st.date+"T00:00").toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});
+ var span=SL[st.slot].split(" – ")[0]+" – "+SL[st.slot+st.svc.k-1].split(" – ")[1];
+ // LIVE mode: POST the booking to the API, then redirect to the Paystack checkout it returns.
+ $("#bk-main").hidden=true;$("#bk-done").hidden=false;
+ $("#bk-done").innerHTML='<h3 style="margin-top:28px">'+(LIVE?"Booking confirmed":"Preview complete")+'</h3><div class="bk-sum"><div><span>Service</span><b>'+st.svc.n+'</b></div><div><span>Date</span><b>'+dd+'</b></div><div><span>Time</span><b>'+span+'</b></div><div class="d"><span>Deposit</span><b>'+fmt(dep)+'</b></div></div><p class="bk-note">'+(LIVE?"A confirmation has been sent to your email.":"No payment was taken and nothing was saved. This is how your confirmation will look once payments are connected.")+'</p><button type="button" class="btn ghost bk-x2" style="margin-top:16px">Close</button>';
+ dlg.querySelector(".bk").scrollTo(0,0)});
+dlg.addEventListener("click",function(e){if(e.target===dlg||e.target.closest(".bk-x")||e.target.closest(".bk-x2"))dlg.close()});
+$("#bk-demo").hidden=LIVE;
+document.addEventListener("click",function(e){var a=e.target.closest("[data-book]");if(!a)return;e.preventDefault();e.stopPropagation();open(a.dataset.service)},true);
 })();
 </script>
 </body>
